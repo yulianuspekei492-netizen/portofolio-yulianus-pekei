@@ -1,6 +1,4 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
+<html lang="id"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portofolio Yulianus Pekei - Web Developer, Software Development, Database Management, dan Digital Marketing.">
@@ -8,12 +6,12 @@
     <title>Yulianus Pekei | Web Developer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Syne:wght@600;700&amp;display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90">
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90" class="loading">
     <div class="page-loader" aria-hidden="true">
         <div class="loader-mark">YP</div>
     </div>
@@ -46,13 +44,13 @@
             <div class="hero-orb hero-orb-two"></div>
             <div class="container">
                 <div class="row align-items-center gy-5">
-                    <div class="col-lg-7 hero-copy reveal">
+                    <div class="col-lg-7 hero-copy reveal visible">
                         <span class="eyebrow">Web Developer &amp; Digital Strategist</span>
                         <h1>Halo, saya <span>Yulianus Pekei.</span></h1>
                         <p class="hero-lead">Saya membangun solusi web yang fungsional, mengelola data dengan terstruktur, dan membantu transformasi digital melalui teknologi.</p>
                         <div class="hero-actions">
                             <a href="#proyek" class="btn btn-primary-custom">Lihat Proyek <span aria-hidden="true">↗</span></a>
-                            <a href="assets/cv-yulianus-pekei.html" class="btn btn-outline-custom" download>Download CV <span aria-hidden="true">↓</span></a>
+                            <a href="assets/cv-yulianus-pekei.html" class="btn btn-outline-custom" download="">Download CV <span aria-hidden="true">↓</span></a>
                         </div>
                         <div class="hero-metrics">
                             <div><strong>9+</strong><span>Tahun Digital Marketing</span></div>
@@ -64,7 +62,7 @@
                         <div class="profile-wrap">
                             <div class="profile-ring"></div>
                             <div class="profile-card">
-                                <img src="assets/images/yuli09.jpeg" alt="Foto profil Yulianus Pekei" id="profileImage">
+                                <img src="yuli09.jpeg" alt="Foto profil Yulianus Pekei" id="profileImage">
                                 <span class="availability"><i></i> Siap berkolaborasi</span>
                             </div>
                             <div class="floating-tag floating-tag-one">PHP Native</div>
@@ -85,7 +83,7 @@
                         <div class="about-panel">
                             <span class="section-number">01</span>
                             <div class="about-icon">
-                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7l9 5 9-5-9-5Zm-7 9v4l7 4 7-4v-4l-7 4-7-4Z"/></svg>
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7l9 5 9-5-9-5Zm-7 9v4l7 4 7-4v-4l-7 4-7-4Z"></path></svg>
                             </div>
                             <h3>Teknologi untuk dampak nyata.</h3>
                             <p>Fokus pada solusi sederhana, dapat digunakan, dan memberi manfaat bagi masyarakat.</p>
@@ -287,24 +285,24 @@
                             </a>
                         </div>
                     </div>
-                    <form id="contactForm" class="contact-form" novalidate>
+                    <form id="contactForm" class="contact-form" novalidate="">
                         <div class="form-heading">
                             <h3>Kirim Pesan</h3>
                             <span>Respons cepat</span>
                         </div>
                         <div class="form-group">
                             <label for="name">Nama Lengkap</label>
-                            <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+                            <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required="">
                             <small class="error-message"></small>
                         </div>
                         <div class="form-group">
                             <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                            <input type="email" id="email" name="email" placeholder="nama@email.com" required="">
                             <small class="error-message"></small>
                         </div>
                         <div class="form-group">
                             <label for="message">Pesan</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Tuliskan pesan atau kebutuhan Anda" required></textarea>
+                            <textarea id="message" name="message" rows="4" placeholder="Tuliskan pesan atau kebutuhan Anda" required=""></textarea>
                             <small class="error-message"></small>
                         </div>
                         <button type="submit" class="btn btn-submit">Kirim Pesan <span>→</span></button>
@@ -328,7 +326,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© <span id="currentYear"></span> Yulianus Pekei. Dibuat dengan semangat untuk Papua.</p>
+                <p>© <span id="currentYear">2026</span> Yulianus Pekei. Dibuat dengan semangat untuk Papua.</p>
                 <a href="#beranda">Kembali ke atas ↑</a>
             </div>
         </div>
@@ -338,5 +336,6 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/main.js"></script>
-</body>
-</html>
+
+
+</body></html>
